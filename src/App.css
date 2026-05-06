@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #0f1111, #141818, #1a1f1f);
+  color: #e0f2f1;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app-shell {
+  max-width: 1500px;
+  margin: 0 auto;
+
+  padding-left: clamp(20px, 6vw, 100px);
+  padding-right: clamp(20px, 6vw, 100px);
+  padding-top: 50px;
+  padding-bottom: 50px;
+
+  min-height: 100vh;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 50px;
+}
+
+.hero-top{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.hero img{
+  width: clamp(42px, 5vw, 58px);
+  height: clamp(42px, 5vw, 58px);
+  object-fit: contain;
+}
+
+.hero h2 {
+  color: #00a3a3;
+  font-size: clamp(2rem, 2.8vw, 2.6rem);
+}
+
+.hero h3 {
+  color: #9ccccc;
+  font-weight: 400;
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+}
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(22px, 2.5vw, 36px);
+}
+
+.card {
+  flex: 0 0 380px;
+  max-width: 380px;
+
+  background: linear-gradient(145deg, #121616, #1c2222);
+  border: 1px solid rgba(0, 128, 128, 0.2);
+  border-radius: 18px;
+
+  padding: clamp(20px, 2.2vw, 30px);
+  min-height: 170px;
+
+  transition: all 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #00a3a3;
+  box-shadow: 0 12px 28px rgba(0, 128, 128, 0.28);
+}
+
+.singleJoke p:first-child {
+  margin-bottom: 14px;
+  font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+  line-height: 1.65;
+}
+
+.singleJoke p:last-child {
+  font-size: clamp(1rem, 1.2vw, 1.1rem);
+  color: #7fbfbf;
+}
+
+.Refresh {
+  display: flex;
+  justify-content: center;
+  margin-top: 55px;
+}
+
+button {
+  background: linear-gradient(135deg, #008080, #00a3a3);
+  color: #e0f2f1;
+
+  border: none;
+  padding: 13px 30px;
+  border-radius: 999px;
+
+  font-size: clamp(1.05rem, 1.3vw, 1.15rem);
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+
+  box-shadow: 0 6px 18px rgba(0, 128, 128, 0.35);
+
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #00a3a3, #00c2c2);
+  box-shadow: 0 10px 26px rgba(0, 128, 128, 0.45);
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+button:focus {
+  outline: none;
+}
+
+button:focus-visible {
+  outline: 2px solid #00a3a3;
+  outline-offset: 2px;
+  border-radius: 999px;
+}
+
+@media (max-width: 1100px) {
+  .card {
+    flex: 0 0 48%;
+    max-width: 48%;
+  }
+}
+
+@media (max-width: 650px) {
+  .card {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .hero h3 {
+    font-size: 1.1rem;
+  }
+
+  .singleJoke p:first-child {
+    font-size: 1.15rem;
+  }
+
+  .singleJoke p:last-child {
+    font-size: 1.05rem;
+  }
+
+  button {
+    font-size: 1.05rem;
+  }
+}
